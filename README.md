@@ -1,5 +1,7 @@
 # Skyscraper Game (Tower Of Blocks)
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Skyscraper-Game/)**
+
 A tower-stacking arcade game built in Unity. A block swings back and forth above your tower — tap to drop it, line it up as precisely as you can, and build the tallest skyscraper possible.
 
 ## Gameplay / Features
